@@ -148,6 +148,7 @@ Compression=none
 SolidCompression=yes
 WizardStyle=modern
 DirExistsWarning=no
+UninstallFilesDir={app}\bin
 UninstallDisplayName={#APP_Name}
 DisableWelcomePage=no
 AppendDefaultDirName=no
